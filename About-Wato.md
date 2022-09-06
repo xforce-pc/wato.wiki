@@ -1,4 +1,6 @@
-[About Otsuka] (https://www.aio.co.id)
+[About Otsuka](https://www.aio.co.id)
+
+[See Feature 3](##-B.3-Feature-3)
 
 # A. Welcome to the wato wiki!
 ![Robi Kurniawan ](https://avatars.githubusercontent.com/u/29964770?s=400&v=4)
