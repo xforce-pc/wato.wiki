@@ -1,5 +1,5 @@
 # A. Welcome to the wato wiki!
-
+![Robi Kurniawan ](https://avatars.githubusercontent.com/u/29964770?s=400&v=4)
 # B. Features
 ## B.1 Feature 1
 ## B.2 Feature 2
@@ -13,4 +13,3 @@
 |Phone Number | Phone number target | 1|
 |Target Name | Name Target | 2 |
 
-![Robi Kurniawan ](https://avatars.githubusercontent.com/u/29964770?s=400&v=4)
