@@ -7,55 +7,6 @@
 # B. Features
 ## B.1 Feature 1
 ## B.2 Feature 2
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- Item titlew | Item Description | Number of Items |
---- | --- | --- |
-|Country area | Code Aountry | 0 |
-|Phone Number | Phone number target | 1|
-|Target Name | Name Target | 2 |
-
- Item titlew | Item Description | Number of Items |
---- | --- | --- |
-|Country area | Code Aountry | 0 |
-|Phone Number | Phone number target | 1|
-|Target Name | Name Target | 2 |
-
-
-
 ## B.3 Feature 3
 ### B.3.1 Sub Item Feature 
 ### B.3.2 Sub Item List
