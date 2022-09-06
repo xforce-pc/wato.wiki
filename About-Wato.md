@@ -1,5 +1,5 @@
 [About Otsuka](https://www.aio.co.id)
-
+[About Wato](#a-welcome-to-the-wato-wiki)
 [See Feature 3](#b3-feature-3)
 
 # A. Welcome to the wato wiki!
